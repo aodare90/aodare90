@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @aodare90
-- 👀 I’m interested in ... Cloud Architecture
-- 🌱 I’m currently learning ... AWS, GCP, Terraform
+- 👀 I’m interested in ... Web Development
+- 🌱 I’m currently learning ... HTML, CSS, Javascript
 - 📚 I’m currently reading ... The Design of Everyday Things by Don Norman
 - 📫 How to reach me .... LinkedIn 
 
