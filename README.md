@@ -2,7 +2,7 @@
 - 👀 I’m interested in ... Web Development
 - 🌱 I’m currently learning ... HTML, CSS, Javascript
 - 📚 I’m currently reading ... The Design of Everyday Things by Don Norman
-- 📫 How to reach me .... LinkedIn 
+- 📫 How to reach me .... LinkedIn or Email 
 
 <!---
 aodare90/aodare90 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
