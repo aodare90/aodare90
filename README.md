@@ -1,5 +1,6 @@
 - 👋 Hi, I’m @aodare90
 - 👀 I’m interested in ... Web Development
+- ✍️ I'm currently writing at DEV Community 
 - 🌱 I’m currently learning ... HTML, CSS, Javascript
 - 📚 I’m currently reading ... The Design of Everyday Things by Don Norman
 - 📫 How to reach me .... LinkedIn or Email 
