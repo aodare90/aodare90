@@ -19,8 +19,8 @@ Writing about programming and web development.
 ## Connect with me
 
 <a href="https://linkedin.com/in/bisade">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" height="28" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" height="30" alt="LinkedIn" />
 </a>
 <a href="https://dev.to/aodare90">
-  <img src="https://img.shields.io/badge/DEV-000000?style=flat-square&logo=devdotto&logoColor=white" height="28" alt="DEV" />
+  <img src="https://img.shields.io/badge/DEV-000000?style=flat-square&logo=devdotto&logoColor=white" height="30" alt="DEV" />
 </a>
