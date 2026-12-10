@@ -1,11 +1,24 @@
-- 👋 Hi, I’m @aodare90
-- 👀 I’m interested in ... [Web Development](https://scrimba.com/fullstack-path-c0fullstack)
-- ✍️ I'm currently writing at [DEV Community](https://dev.to/aodare90) 
-- 🌱 I’m currently learning ... HTML, CSS, JavaScript
-- 📚 I’m currently reading ... The Design of Everyday Things by Don Norman
-- 📫 How to reach me .... [LinkedIn](https://www.linkedin.com/in/bisade/) 
+# Hi, I'm Abis 👋
 
-<!---
-aodare90/aodare90 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Front-End Developer & Technical Writer**
+
+Writing about programming and web development.
+
+📍 Edinburgh, Scotland, United Kingdom
+
+## Languages & Technologies
+
+![My Skills](https://skillicons.dev/icons?i=html,css,js,figma)
+
+## Development Tools
+
+![My Tools](https://skillicons.dev/icons?i=git,github,vscode,webflow)
+
+## Selected Projects
+
+- [Alderwick Studios](https://github.com/aodare90/alderwick-studios)
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bisade)
+[![DEV Community](https://img.shields.io/badge/DEV-Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aodare90)
