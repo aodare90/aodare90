@@ -1,10 +1,8 @@
 # Hi, I'm Abis 👋
 
-**Front-End Developer & Technical Writer**
+**Front-End Developer**
 
 Writing about programming and web development.
-
-📍 Edinburgh, Scotland, United Kingdom
 
 ## Languages & Technologies
 
@@ -20,5 +18,5 @@ Writing about programming and web development.
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bisade)
-[![DEV Community](https://img.shields.io/badge/DEV-Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aodare90)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bisade)
+[![DEV](https://img.shields.io/badge/DEV-000000?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/aodare90)
