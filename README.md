@@ -12,7 +12,7 @@ Writing about programming and web development at [DEV](https://dev.to/aodare90).
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,webflow" height="30" alt="Development Tools" />
 
-## Design Projects
+## Design Portfolio
 
 - [Behance Portfolio](https://www.behance.net/bisade)
 - [Alderwick Studios](https://github.com/aodare90/alderwick-studios)
