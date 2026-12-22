@@ -15,7 +15,7 @@ Writing about programming and web development at [DEV](https://dev.to/aodare90).
 ## Design Portfolio
 
 - [Behance Portfolio](https://www.behance.net/bisade)
-- [Alderwick Studios](https://github.com/aodare90/alderwick-studios)
+- [Dribbble Portfolio](https://dribbble.com/_bisade)
 
 ## Connect with me
 
