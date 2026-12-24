@@ -10,7 +10,7 @@ Writing about programming and web development at [DEV](https://dev.to/aodare90).
 
 ## Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" height="30" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,astro" height="30" alt="Git, GitHub, VS Code, Astro" />
 
 ## Design Portfolio
 
